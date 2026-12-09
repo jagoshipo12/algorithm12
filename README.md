@@ -48,8 +48,13 @@
 
 ### Homework12
 [PebblePlacement](./Homework/PebblePlacement.pde)
-![Alt homework11](./Homework/pebble_placement.png)
+![Alt homework12](./Homework/pebble_placement.png)
 
 ### Homework13
 [BFS&DFS](./Homework/BFSDFS.pde)
-![Alt homework11](./Homework/bfs_dfs.png)
+![Alt homework13](./Homework/bfs_dfs.png)
+
+### Homework14 
+[Kruskal](./Homework/Kruskal.pde)
+![Alt homework14](./Homework/kruskal_algorithm.png)
+
